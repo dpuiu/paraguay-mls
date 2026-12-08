@@ -1,0 +1,3 @@
+ID,City,Type,Price,Latitude,Longitude,Bedrooms,Area,Status,Image,WhatsApp,Description
+PY001,Asunción,Casa,150000,-25.2867,-57.647,3,230,Active,,,Casa de ejemplo
+PY002,San Bernardino,Casa,220000,-25.31,-57.30,4,310,Sold,,,Ejemplo vendido

@@ -1,0 +1,16 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "Paraguay MLS"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Properties
+      - href: submit.qmd
+        text: Submit Property
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

@@ -1,0 +1,5 @@
+[
+  {"ID":"DEMO001","City":"Asunción","Type":"House","PriceUSD":150000,"Bedrooms":3,"AreaM2":220,"Latitude":-25.2867,"Longitude":-57.647,"Description":"Sample listing, not a real property.","WhatsApp":"","PhotoURL":"","Status":"Active"},
+  {"ID":"DEMO002","City":"San Bernardino","Type":"House","PriceUSD":220000,"Bedrooms":4,"AreaM2":310,"Latitude":-25.31,"Longitude":-57.3,"Description":"Sample sold listing; should never appear publicly.","WhatsApp":"","PhotoURL":"","Status":"Sold"},
+  {"ID":"DEMO003","City":"Luque","Type":"Apartment","PriceUSD":95000,"Bedrooms":2,"AreaM2":85,"Latitude":-25.27,"Longitude":-57.49,"Description":"Sample listing, not a real property.","WhatsApp":"","PhotoURL":"","Status":"Active"}
+]

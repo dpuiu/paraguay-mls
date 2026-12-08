@@ -1,0 +1,6 @@
+[
+  {"ID":"PY001","City":"Asunción","Type":"Casa","Price":150000,"Latitude":-25.2867,"Longitude":-57.6470,"Bedrooms":3,"Area":230,"Status":"Active","Image":"","WhatsApp":"","Description":"Casa de ejemplo en Asunción"},
+  {"ID":"PY002","City":"San Bernardino","Type":"Casa","Price":220000,"Latitude":-25.31,"Longitude":-57.30,"Bedrooms":4,"Area":310,"Status":"Active","Image":"","WhatsApp":"","Description":"Casa de ejemplo en San Bernardino"},
+  {"ID":"PY003","City":"Luque","Type":"Departamento","Price":95000,"Latitude":-25.27,"Longitude":-57.49,"Bedrooms":2,"Area":95,"Status":"Active","Image":"","WhatsApp":"","Description":"Departamento de ejemplo en Luque"},
+  {"ID":"PY004","City":"Encarnación","Type":"Casa","Price":180000,"Latitude":-27.33,"Longitude":-55.87,"Bedrooms":3,"Area":210,"Status":"Sold","Image":"","WhatsApp":"","Description":"Propiedad vendida; no se muestra"}
+]
