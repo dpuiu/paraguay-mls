@@ -1,9 +1,19 @@
 ---
-title: "Submit a property"
+title: "List Your Property"
 ---
 
-Agents can submit a listing using the Google Form. Google sign-in is required for file uploads. New listings remain hidden until approved.
+## Submit a Property
 
-**[Open property submission form](https://forms.google.com/)**
+Advertise your property.
 
-Replace this link with your own Google Form URL. To update a sold property, contact the administrator to change its status to `Sold` in Google Sheets. Agent self-service status changes can be added later with authorization checks.
+Complete the form below to submit your property for review.
+
+```{=html}
+<iframe
+  src="https://docs.google.com/forms/d/e/1FAIpQLSepg3VLQ7lVwNSO1W45_2Ax9wsRLEzC9M01SY_qya-y0bg4-A/viewform?embedded=true"
+  width="100%"
+  height="1400"
+  style="border:0;"
+  loading="lazy">
+</iframe>
+```
